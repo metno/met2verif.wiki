@@ -6,3 +6,17 @@ Initializing a file
 .. code-block:: bash
 
    met2verif init -lt 0:66 -l locations.txt -o data.nc
+
+Adding observations
+-------------------
+
+.. code-block:: bash
+
+   met2verif addobs [files] -v TA -i 0 -o data.nc
+
+Adding forecasts
+----------------
+
+.. code-block:: bash
+
+   met2verif addfcst [files] -v air_temperature_2m --add=-273.15 -o data.nc
