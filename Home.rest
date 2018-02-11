@@ -1,0 +1,8 @@
+
+
+Initializing a file
+-------------------
+
+.. code-block:: bash
+
+   met2verif init -lt 0:66 -l locations.txt -o data.nc
