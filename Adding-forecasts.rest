@@ -1,8 +1,10 @@
 Finally, use `addfcst` to add forecasts to the Verif file. The command parses the time and forecast_reference_time variables in the file to determine where to in the file to put the values. If the forecast initialization time does not exist, then new ones are created.
 
 met2verif can handle:
+
 - lat/lon (e.g. ECMWF) or projected grids (e.g. MEPS)
-- 
+- different gridpoints among the input files (MEPS changed grid in September 2017)
+- The nearest neighbour is used when interpolating from the grid to the point. If the input files have projection information (typically x and y coordinates in the file), then the nearest neighbour is found on this plane. Otherwise, the nearest neighbour in lat/lon space is used. This will typically give the same nearest neighbour, except perhaps when the grid is rotated.
 
 .. code-block:: bash
 
