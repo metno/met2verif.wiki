@@ -1,6 +1,7 @@
 The ``met2verif`` package is used to assemble MET-Norway forecasts and observations into a verification file, which can be used by Verif (https://github.com/WFRT/verif).
 
 There are three steps:
+
 1) Initialize the file with the stations you want
 2) Add observations to the file
 3) Add forecasts to the file
