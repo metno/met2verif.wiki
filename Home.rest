@@ -1,9 +1,18 @@
-The ``met2verif`` package is used to assemble MET-Norway forecasts and observations into a verification file, which can be used by Verif (https://github.com/WFRT/verif).
+The ``met2verif`` package is used to assemble MET-Norway forecasts and observations into a verification file, which can be used by Verif (https://github.com/WFRT/verif). See the [[README.rst|https://github.com/metno/met2verif]] file for installation instructions.
 
-There are three steps:
+There are three steps to using `met2verif`:
 
 1) Initialize the file with the stations you want
 2) Add observations to the file
 3) Add forecasts to the file
 
-See the [[README.rst|https://github.com/metno/met2verif]] file for installation instructions.
+Quick start
+-----------
+
+This creates a verification file for the Kalman Filtered temperature forecast for september 2017:
+
+.. code-block: bash
+
+   met2verif init -lt 0:66 -l locations/good.txt -o verif.nc
+   met2verif addobs -i 0,6,12,18 /lustre/storeA/users/thomasn/kdvh/201709*.txt -v TA -o verif.nc
+   met2verif addfcst /lustre/storeB/immutable/archive/projects/metproduction/meps/2017/09/??/meps_mbr0_kf_2_5km_201709??T??Z.nc -v air_temperature_2m -o verif.nc
