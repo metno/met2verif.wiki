@@ -25,9 +25,17 @@ To add a standard name and units (optional) use -s and u respectively.
 Adding observations
 -------------------
 
+To add observations to the file, use the `addobs` command. This takes one or more Ulric observation files and fills in observations into the appropriate times and leadtimes. The station IDs in the input files are linked to the station IDs in the Verif file. In many cases this operation will add new forecast initialization times to the file.
+
+A single observation will often be added in multiple places. Firstly, if the leadtimes span multiple days, then an observation will be useful once for each forecast lead day, but for different forecast intialization times.
+
+Secondly, if the forecast model is run multiple times a day, then the observation will likely be used for each of these runs, though at different leadtimes. The `addobs` command needs to know what initialization hours the forecasts are run at, so that it can initialize the correct new times. This is specified by the -i flag. For example, for MEPS, which is run at 00, 06, 12, and 18 UTC, the following command can be used:
+
 .. code-block:: bash
 
-   met2verif addobs [files] -v TA -i 0 -o data.nc
+   met2verif addobs [files] -v TA -i 0,6,12,18 -o data.nc
+
+The command also requires you to specify which variable to use from the Ulric files using `-v` followed by the variable name. in the KDVH database, TA is temperature.
 
 Adding forecasts
 ----------------
