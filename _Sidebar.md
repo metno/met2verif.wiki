@@ -1,5 +1,5 @@
 - [[Home]]
 - [[Installation]]
-- [[Initializing]]
+- [[Initializing the file]]
 - [[Adding observations]]
 - [[Adding forecasts]]
