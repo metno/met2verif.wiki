@@ -42,6 +42,10 @@ Adding forecasts
 
 Finally, use `addfcst` to add forecasts to the Verif file. The command parses the time and forecast_reference_time variables in the file to determine where to in the file to put the values. If the forecast initialization time does not exist, then new ones are created.
 
+met2verif can handle:
+- lat/lon (e.g. ECMWF) or projected grids (e.g. MEPS)
+- 
+
 .. code-block:: bash
 
    met2verif addfcst [files] -v air_temperature_2m --add=-273.15 -o data.nc
