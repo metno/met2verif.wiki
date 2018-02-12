@@ -5,3 +5,5 @@ There are three steps:
 1) Initialize the file with the stations you want
 2) Add observations to the file
 3) Add forecasts to the file
+
+See the [[README.rst|https://github.com/metno/met2verif]] file for installation instructions.
