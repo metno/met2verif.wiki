@@ -11,7 +11,7 @@ Quick start
 
 This creates a verification file for the Kalman Filtered temperature forecast for september 2017:
 
-.. code-block: bash
+.. code-block:: bash
 
    met2verif init -lt 0:66 -l locations/good.txt -o verif.nc
    met2verif addobs -i 0,6,12,18 /lustre/storeA/users/thomasn/kdvh/201709*.txt -v TA -o verif.nc
