@@ -1,2 +1,5 @@
 - [[Home]]
 - [[Installation]]
+- [[Initializing]]
+- [[Adding observations]]
+- [[Adding forecasts]]
