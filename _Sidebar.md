@@ -1,4 +1,4 @@
-- [[Home]]
+- [[Overview|Home]]
 - [[Installation]]
 - [[Initializing the file]]
 - [[Adding observations]]
