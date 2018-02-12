@@ -40,6 +40,14 @@ The command also requires you to specify which variable to use from the Ulric fi
 Adding forecasts
 ----------------
 
+Finally, use `addfcst` to add forecasts to the Verif file. The command parses the time and forecast_reference_time variables in the file to determine where to in the file to put the values. If the forecast initialization time does not exist, then new ones are created.
+
 .. code-block:: bash
 
    met2verif addfcst [files] -v air_temperature_2m --add=-273.15 -o data.nc
+
+When comparing MEPS with a nowcast system, it is useful to simulate the delay in the MEPS production (2 hours). This can be done using the `--delays` option. Another use of this option is when comparing MEPS with a nowcasting system, the later which can for example have new forecasts initialized every hour. By specifying several delays, the command will duplicate the forecast for several different delay hours. Each delay creates a new initialization time, and the leadtimes are appropriately shifted.
+
+.. code-block:: bash
+
+   met2verif addfcst [files] -v air_temperature_2m --add=-273.15 -o data.nc --delays 2:7
