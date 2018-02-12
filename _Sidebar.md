@@ -1,5 +1,5 @@
 - [[Overview|Home]]
-- [[Installation]]
-- [[Initializing the file]]
-- [[Adding observations]]
-- [[Adding forecasts]]
+- Tutorial
+  - [[Initializing the file]]
+  - [[Adding observations]]
+  - [[Adding forecasts]]
