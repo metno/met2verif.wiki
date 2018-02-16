@@ -1,4 +1,4 @@
-- [[Overview|Home]]
+- [[Home]]
 - Tutorial
   - [[Initializing the file]]
   - [[Adding observations]]
