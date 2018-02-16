@@ -1,5 +1,8 @@
 Initializing the file sets up the locations (their latitude, longitude, and elevation) as well as forecast leadtimes. After initialization, the file will be empty since there are no forecast initialization times added yet.
 
+Location metadata
+-----------------
+
 The location file contains the station id and lat/lon/elev information. Two input formats are supported, the this is auto-detected when opening the file. The standard KDVH metadata format can be used. Alternatively, the following format is also recognized:
 
 .. code-block:: bash
