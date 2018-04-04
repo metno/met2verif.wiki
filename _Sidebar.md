@@ -1,6 +1,6 @@
 - [[Home]]
 - Tutorial
   - [[Initializing the file]]
+  - [[Downloading observations]]
   - [[Adding observations]]
   - [[Adding forecasts]]
-  - [[Downloading observations]]
