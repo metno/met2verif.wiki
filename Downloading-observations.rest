@@ -1,0 +1,3 @@
+.. code-block:: bash
+
+   met2verif download -v TA -sd 20180101 -ed 20180301 -o observations.txt -l 18700
