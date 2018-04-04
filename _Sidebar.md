@@ -3,3 +3,4 @@
   - [[Initializing the file]]
   - [[Adding observations]]
   - [[Adding forecasts]]
+  - [[Downloading observations]]
