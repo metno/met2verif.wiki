@@ -10,6 +10,8 @@ met2verif can handle:
 
    met2verif addfcst [files] -v air_temperature_2m --add=-273.15 -o data.nc
 
+Use `--add` and/or ``--multiply`` to adjust forecast values such that they have the same units as the observations, if needed.
+
 Simulating production delays
 ----------------------------
 
@@ -26,4 +28,4 @@ Wind speed can be computed from x and y-wind by specifying the names of the x an
 
 .. code-block:: bash
 
-   met2verif addfcst [files] -v x_wind_10m,y_wind_10m --windspeed --add=-273.15 -o data.nc --delays 2:7
+   met2verif addfcst [files] -v x_wind_10m,y_wind_10m --windspeed -o data.nc
