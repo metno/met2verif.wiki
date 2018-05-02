@@ -8,6 +8,11 @@ To initialize a file a command-like the following can be used:
 
 This creates a file with forecast leadtimes 0 through 66 (hours). The locations.txt file must contain the location metadata and the file is written to data.nc.
 
+Predefined location files
+-------------------------
+
+There are several location files available in the ./locations/ directory in the root of the repository.
+
 Location file
 -------------
 
