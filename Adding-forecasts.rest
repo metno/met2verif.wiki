@@ -10,7 +10,7 @@ met2verif can handle:
 
    met2verif addfcst [files] -v air_temperature_2m --add=-273.15 -o data.nc
 
-Use `--add` and/or ``--multiply`` to adjust forecast values such that they have the same units as the observations, if needed.
+Use ``--add`` and/or ``--multiply`` to adjust forecast values such that they have the same units as the observations, if needed. Note that the ``--add=-273.15`` syntax is needed when the number to be added is negative, since otherwise the number is treated as another argument.
 
 Simulating production delays
 ----------------------------
