@@ -18,3 +18,12 @@ When comparing MEPS with a nowcast system, it is useful to simulate the delay in
 .. code-block:: bash
 
    met2verif addfcst [files] -v air_temperature_2m --add=-273.15 -o data.nc --delays 2:7
+
+Retrieving windspeed from x-wind and y-wind
+-------------------------------------------
+
+Wind speed can be computed from x and y-wind by specifying the names of the x and y-wind variables with -v and adding --windspeed:
+
+.. code-block:: bash
+
+   met2verif addfcst [files] -v x_wind_10m,y_wind_10m --windspeed --add=-273.15 -o data.nc --delays 2:7
