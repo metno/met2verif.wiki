@@ -17,4 +17,4 @@ This creates a verification file for the Kalman Filtered temperature forecast fo
    met2verif init -lt 0:66 -l locations/good.txt -o verif.nc
    met2verif download -v TA -o obs.txt -sd 20170901 -ed 20170930 -l locations/good.txt --debug
    met2verif addobs -i 0,6,12,18 obs.txt -v TA -o verif.nc
-   met2verif addfcst /lustre/storeB/immutable/archive/projects/metproduction/meps/2017/09/??/meps_mbr0_kf_2_5km_201709??T??Z.nc -v air_temperature_2m -o verif.nc
+   met2verif addfcst /lustre/storeB/immutable/archive/projects/metproduction/meps/2017/09/??/meps_mbr0_kf_2_5km_201709??T??Z.nc --add=-273.15 -v air_temperature_2m -o verif.nc
