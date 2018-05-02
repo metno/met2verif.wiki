@@ -1,5 +1,8 @@
-Observations from KDVH can be downloaded into text files.
+Observations from KDVH can be downloaded into text files. 
 
 .. code-block:: bash
-
    met2verif download -v TA -sd 20180101 -ed 20180301 -o observations.txt -l 18700
+   met2verif download -v TA -sd 20180101 -ed 20180301 -o observations.txt -l locations/good.txt
+   met2verif download -v TA -sd 20180101 -ed 20180301 -o observations.txt
+
+The first line downloads observations for station 18700 (Blindern-Oslo). The second line downloads only the stations specified in locations/good.txt, and the last downloads all available stations.
