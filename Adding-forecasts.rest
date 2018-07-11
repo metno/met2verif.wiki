@@ -30,9 +30,7 @@ Wind speed can be computed from x and y-wind by specifying the names of the x an
 
    met2verif addfcst [files] -v x_wind_10m,y_wind_10m --windspeed -o data.nc
 
-What forecast files are supported?
-----------------------------------
+Forecast files requirements
+---------------------------
 
-NetCDF files are supported and the following dimensions are autodetected:
-
-- time, ensemble_member, x, y
+Files must be NetCDF. met2verif tries to auto-detect dimensions and recognizes the following: time, ensemble_member, x, y. Only time and one of x, and y are required. If ensember_member is available, then met2verif will take the ensemble mean over all members (or the members specified by ``-e``). To figure out the leadtime, the forecast_reference_time variable is used as the forecasts initialization time. If this is missing, then the first timestep from time is used as the initialization time.
