@@ -29,3 +29,10 @@ Wind speed can be computed from x and y-wind by specifying the names of the x an
 .. code-block:: bash
 
    met2verif addfcst [files] -v x_wind_10m,y_wind_10m --windspeed -o data.nc
+
+What forecast files are supported?
+----------------------------------
+
+NetCDF files are supported and the following dimensions are autodetected:
+
+- time, ensemble_member, x, y
