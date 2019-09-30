@@ -21,6 +21,18 @@ When comparing MEPS with a nowcast system, it is useful to simulate the delay in
 
    met2verif addfcst [files] -v air_temperature_2m --add=-273.15 -o data.nc --delays 2:7
 
+Accumulated variables
+---------------------
+
+Precipitation is often accumulated in the input files. However, you often want deaccumulated variables in the verif file. This can be done by specifying the ``--deacc`` option.
+
+Aggregation in time
+-------------------
+
+If the timestep of the input file is shorter than in the verif file, then you in some cases (precipitation) want to aggregate all values between the timesteps. This is done by supplying the ``--agg`` option.
+
+
+
 Retrieving windspeed from x-wind and y-wind
 -------------------------------------------
 
