@@ -45,7 +45,7 @@ Wind speed can be computed from x and y-wind by specifying the names of the x an
 Neighbourhoods
 --------------
 
-To compute a neighbourhood average, instead of a point value, use the``-n`` option by specifying the neighbourhood half width. For example ``-n 5`` uses an 11x11 square neighbourhood centred on the nearest neighbour.
+To compute a neighbourhood average, instead of a point value, use the ``-n`` option by specifying the neighbourhood half width. For example ``-n 5`` uses an 11x11 square neighbourhood centred on the nearest neighbour.
 
 Forecast files requirements
 ---------------------------
