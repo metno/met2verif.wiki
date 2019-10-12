@@ -2,8 +2,10 @@ Observations from frost can be downloaded into text files. First, register for a
 
 You will also need to know the name of the variable you want to download. This can be found [[here|https://frost.met.no/elementtable]].
 
+Observations can then be downloaded as follows:
+
 .. code-block:: bash
 
    met2verif download -v air_temperature -sd 20180101 -ed 20180301 -o observations.txt -l 18700 -id <your_frost_id>
    met2verif download -v air_temperature -sd 20180101 -ed 20180301 -o observations.txt -l locations/good.txt  <your_frost_id>
-The first line downloads observations for station 18700 (Blindern-Oslo). The second line downloads only the stations specified in locations/good.txt.
+The first line downloads observations for station 18700 (Blindern-Oslo). The second line downloads only the stations specified in locations/good.txt. Specify the startdate (YYYYMMDD) with ``-sd`` and the end date with ``-ed``. Use ``-o`` to specify the file to write the observations in.
