@@ -23,6 +23,17 @@ The location file contains the station id and lat/lon/elev information. Two inpu
    18700 lat=60 lon=10 elev=30
    4460 lat=61 lon=11 elev=100
 
+Probabilistic files
+-------------------
+
+Use ``-t`` to initialize a file with thresholds for which the CDF will be calculated when using ``addfcst``. Similarly use ``-q`` to specify quantiles. Here is an example
+
+.. code-block:: bash
+
+   met2verif init -lt 0:66 -l locations.txt -o data.nc -t 0.2,0.5,1,2,5 -q 0.1:0.1:0.9
+
+This creates the thresholds 0.2, 0.5, 1, 2, and 5, which could be in mm for a precipitation file. In addition the quantiles 0.1, 0.2, ..., 0.9 are also initialized.
+
 Output file metadata
 --------------------
 
