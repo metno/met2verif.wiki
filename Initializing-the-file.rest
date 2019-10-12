@@ -23,6 +23,11 @@ The location file contains the station id and lat/lon/elev information. Two inpu
    18700 lat=60 lon=10 elev=30
    4460 lat=61 lon=11 elev=100
 
+Accumulation in time
+--------------------
+
+If a verification file for say 6 hour precipitation accumulations are desired, then you should initialize the file with ``-lt 0:6:66`` as this will create one leadtime for every 6 hours. Then using ``--agg`` in ``addfcst`` will aggregate the hourly values in the input forecast files to 6 hour values.
+
 Probabilistic files
 -------------------
 
