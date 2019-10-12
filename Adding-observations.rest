@@ -1,4 +1,4 @@
-To add observations to the file, use the `addobs` command. This takes one or more Ulric observation files and fills in observations into the appropriate times and leadtimes. The station IDs in the input files are linked to the station IDs in the Verif file. In many cases this operation will add new forecast initialization times to the file.
+To add observations to the file, use the `addobs` command. This takes one or more Frost observation files and fills in observations into the appropriate times and leadtimes. The station IDs in the input files are linked to the station IDs in the Verif file. In many cases this operation will add new forecast initialization times to the file.
 
 A single observation will often be added in multiple places. Firstly, if the leadtimes span multiple days, then an observation will be useful once for each forecast lead day, but for different forecast intialization times.
 
