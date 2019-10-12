@@ -52,6 +52,8 @@ Probabilistic information
 
 Probabilistic information is automatically added if the file was initialized with ``-t`` and/or ``-q``. No extra options are needed in the ``addfcst`` stage. The probabilities will be calculated based on the ensemble information in the file. Also, if a neighbourhood (``-n``) is used, then the probabilistic information is based on both the ensemble members and neighbourhood. I.e. for a neighbourhood of 15x15 and 10 ensemble members, the probabilities are computed from the 2250 values.
 
+Also, probabilistic information is based on time-aggregated values if ``--agg`` is used. For example, if 6h accumulations are calculated, then each member (and neighbourhood pixel) is first aggregated in time, then the probabilities are computed.
+
 Forecast files requirements
 ---------------------------
 
