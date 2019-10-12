@@ -15,11 +15,11 @@ Use ``--add`` and/or ``--multiply`` to adjust forecast values such that they hav
 Simulating production delays
 ----------------------------
 
-When comparing MEPS with a nowcast system, it is useful to simulate the delay in the MEPS production (2 hours). This can be done using the `--delays` option. Another use of this option is when comparing MEPS with a nowcasting system, the later which can for example have new forecasts initialized every hour. By specifying several delays, the command will duplicate the forecast for several different delay hours. Each delay creates a new initialization time, and the leadtimes are appropriately shifted.
+When comparing MEPS with a nowcast system, it is useful to simulate the delay in the MEPS production (2 hours). This can be done using the `-r` option. Another use of this option is when comparing MEPS with a nowcasting system, the later which can for example have new forecasts initialized every hour. By specifying several delays, the command will duplicate the forecast for several different delay hours. Each delay creates a new initialization time, and the leadtimes are appropriately shifted.
 
 .. code-block:: bash
 
-   met2verif addfcst [files] -v air_temperature_2m --add=-273.15 -o data.nc --delays 2:7
+   met2verif addfcst [files] -v air_temperature_2m --add=-273.15 -o data.nc -r 2:7
 
 Accumulated variables
 ---------------------
