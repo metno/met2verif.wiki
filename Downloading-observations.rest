@@ -1,4 +1,4 @@
-Observations from frost can be downloaded into text files. First, register for an account on [[frost.met.no|frost.met.no]]. You will need to save the API Id.
+Observations from frost can be downloaded into text files. First, register for an account on [[frost.met.no|https://frost.met.no]]. You will need to save the API Id.
 
 .. code-block:: bash
 
