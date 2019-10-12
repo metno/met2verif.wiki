@@ -1,4 +1,4 @@
-Initializing the file sets up the locations (their latitude, longitude, and elevation) as well as forecast leadtimes. After initialization, the file will be empty since there are no forecast initialization times added yet.
+Initializing the file sets up the locations (their latitude, longitude, and elevation), forecast leadtimes, and probabilistic thresholds (optional). After initialization, the file will be empty since there are no forecast initialization times added yet.
 
 To initialize a file a command-like the following can be used:
 
@@ -32,7 +32,7 @@ Use ``-t`` to initialize a file with thresholds for which the CDF will be calcul
 
    met2verif init -lt 0:66 -l locations.txt -o data.nc -t 0.2,0.5,1,2,5 -q 0.1:0.1:0.9
 
-This creates the thresholds 0.2, 0.5, 1, 2, and 5, which could be in mm for a precipitation file. In addition the quantiles 0.1, 0.2, ..., 0.9 are also initialized.
+This creates the thresholds 0.2, 0.5, 1, 2, and 5, which could be in mm for a precipitation file. In addition the quantiles 0.1, 0.2, ..., 0.9 are also initialized. If you want a purely deterministic evaluation, then omit ``-t`` and ``-q``.
 
 Output file metadata
 --------------------
