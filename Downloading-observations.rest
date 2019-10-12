@@ -1,5 +1,7 @@
 Observations from frost can be downloaded into text files. First, register for an account on [[frost.met.no|https://frost.met.no]]. You will need to save the API Id.
 
+You will also need to know the name of the variable you want to download. This can be found [[here|https://frost.met.no/elementtable]].
+
 .. code-block:: bash
 
    met2verif download -v air_temperature -sd 20180101 -ed 20180301 -o observations.txt -l 18700 -id <your_frost_id>
